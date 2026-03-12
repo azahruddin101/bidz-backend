@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Non Blacklist Certificate</title>
+  <style>
+    @page {
+      size: A4;
+
+      margin-top: {
+          {
+          marginTop
+        }
+      }
+
+      mm;
+
+      margin-right: {
+          {
+          marginRight
+        }
+      }
+
+      mm;
+
+      margin-bottom: {
+          {
+          marginBottom
+        }
+      }
+
+      mm;
+
+      margin-left: {
+          {
+          marginLeft
+        }
+      }
+
+      mm;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      font-size: 12pt;
+      line-height: 1.6;
+      color: #000;
+      background: #ffffff;
+      padding: 0;
+      margin: 0;
+      height: 100vh;
+      width: 100%;
+    }
+
+    .document {
+      width: 100%;
+
+      padding-top: {
+          {
+          marginTop
+        }
+      }
+
+      mm;
+
+      padding-left: {
+          {
+          marginLeft
+        }
+      }
+
+      mm;
+
+      padding-right: {
+          {
+          marginRight
+        }
+      }
+
+      mm;
+
+      padding-bottom: {
+          {
+          marginBottom
+        }
+      }
+
+      mm;
+      box-sizing: border-box;
+    }
+
+    .date {
+      text-align: right;
+      margin-bottom: 30px;
+      font-weight: normal;
+    }
+
+    .recipient {
+      margin-bottom: 25px;
+      line-height: 1.8;
+    }
+
+    .recipient strong {
+      display: inline-block;
+      width: 100px;
+    }
+
+    .subject {
+      margin-bottom: 25px;
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    .tender-no {
+      margin-bottom: 25px;
+      font-weight: bold;
+    }
+
+    .salutation {
+      margin-bottom: 20px;
+    }
+
+    .body-text {
+      text-align: justify;
+      margin-bottom: 20px;
+      line-height: 1.8;
+    }
+
+    .signature-section {
+      margin-top: 50px;
+    }
+
+    .signature-line {
+      margin-bottom: 8px;
+    }
+
+    .company-name {
+      font-weight: bold;
+      margin-bottom: 40px;
+    }
+
+    .signatory-info {
+      line-height: 1.8;
+    }
+
+    .signatory-name {
+      font-weight: bold;
+    }
+
+    .watermark {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 0;
+      opacity: 0.15;
+      pointer-events: none;
+      max-width: 400px;
+      max-height: 400px;
+    }
+
+    .watermark img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .document {
+      position: relative;
+      z-index: 1;
+    }
+  </style>
+</head>
+
+<body>
+  {{#if watermarkImage}}
+  <div class="watermark">
+    <img src="{{watermarkImage}}" alt="Watermark">
+  </div>
+  {{/if}}
+  <div class="document">
+    <!-- Date -->
+    <div class="date">
+      Date: {{date}}
+    </div>
+
+    <!-- Recipient Details -->
+    <div class="recipient">
+      <div><strong>To,</strong></div>
+      <div><strong>The Commandant,</strong></div>
+      <div>{{commandant}}</div>
+      <div>{{organization}}</div>
+      <div>{{address}}</div>
+    </div>
+
+    <!-- Subject -->
+    <div class="subject">
+      Subject: Undertaking for Non-blacklisting
+    </div>
+
+    <!-- Tender Number -->
+    <div class="tender-no">
+      Ref: Tender No. {{tenderNo}}
+    </div>
+
+    <!-- Salutation -->
+    <div class="salutation">
+      Dear Sir/Madam,
+    </div>
+
+    <!-- Body Text -->
+    <div class="body-text">
+      I/We hereby submit this undertaking in connection with the above-referenced tender.
+      I/We solemnly declare and undertake that <strong>{{companyName}}</strong> has not been blacklisted,
+      debarred, or suspended by any Government Department, Public Sector Undertaking, or any other
+      organization in India or abroad.
+    </div>
+
+    <div class="body-text">
+      I/We further undertake that we have not been convicted of any criminal offense or involved in
+      any fraudulent practices. We confirm that all information provided in our tender submission
+      is true, correct, and complete to the best of our knowledge and belief.
+    </div>
+
+    <div class="body-text">
+      I/We understand that if any information provided by us is found to be false or misleading at
+      any stage, our tender/contract may be rejected/terminated, and we shall be liable for legal
+      action as per applicable laws. We also understand that we may be blacklisted from future
+      participation in tenders.
+    </div>
+
+    <div class="body-text">
+      This undertaking is being submitted voluntarily and without any coercion or undue influence.
+    </div>
+
+    <!-- Signature Section -->
+    <div class="signature-section">
+      <div class="company-name">
+        For {{companyName}}
+      </div>
+
+      <div class="signatory-info">
+        <div class="signature-line">
+          ________________________
+        </div>
+        <div class="signatory-name">
+          {{signatoryName}}
+        </div>
+        <div>
+          {{designation}}
+        </div>
+        <div>
+          (Authorized Signatory)
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
