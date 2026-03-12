@@ -374,3 +374,44 @@ ISC
 ## Support
 
 For issues or questions, please contact support@bidz.com
+
+# MongoDB Configuration
+MONGO_URI=mongodb://localhost:27017/bidz-db
+
+# Server Configuration
+PORT=5000
+NODE_ENV=development
+
+# JWT Configuration
+JWT_SECRET=bidz_jwt_secret_key_123456789_change_in_production
+JWT_EXPIRE=7d
+JWT_REFRESH_SECRET=bidz_jwt_refresh_secret_key_987654321_change_in_production
+JWT_REFRESH_EXPIRE=30d
+
+# Email Configuration (for account deletion verification)
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_SERVICE=gmail
+EMAIL_USER=your_email@gmail.com
+EMAIL_PASSWORD=your_app_password
+EMAIL_FROM_NAME=Bidz Support
+FROM_EMAIL=noreply@bidz.com
+CONTACT_EMAIL=admin@bidz.com
+# Bcrypt
+BCRYPT_SALT_ROUNDS=10
+
+
+# Razorpay Configuration (Subscription & Payments)
+# Use dummy credentials below for testing - Update with real credentials from https://dashboard.razorpay.com
+RAZORPAY_KEY_ID=rzp_test_SNr207dti1HgYn
+RAZORPAY_KEY_SECRET=UxnWfnQxpPt0gx0xnHj0Ti2C
+
+# Frontend URL (for CORS)
+FRONTEND_URL=http://localhost:3000
+
+# API Documentation
+API_DOCS_ENABLED=true
+
+# Subscription Settings
+DEFAULT_TRIAL_DAYS=0
+SUBSCRIPTION_CHECK_INTERVAL_HOURS=24
